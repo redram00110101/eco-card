@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECO CARD - Digital Contact Card Issuing</title>
+    <style>
+        :root {
+            --primary-bg: #0d1b2a;
+            --primary-light: #1b263b;
+            --primary-dark: #1976d2;
+            --accent: #90caf9;
+            --text: #e3f2fd;
+            --card-bg: #23395d;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: var(--primary-bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            transition: background 0.3s, color 0.3s;
+        }
+        header {
+            background: var(--primary-dark);
+            color: var(--text);
+            padding: 2rem 0 1rem 0;
+            text-align: center;
+            border-bottom: 2px solid var(--accent);
+        }
+        .container {
+            max-width: 600px;
+            margin: 2rem auto;
+            background: var(--primary-light);
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(25, 118, 210, 0.12);
+            padding: 2rem;
+        }
+        h1 {
+            margin-bottom: 0.5rem;
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+        }
+        h2 {
+            color: var(--accent);
+            margin-bottom: 0.7rem;
+        }
+        .section {
+            margin-bottom: 2rem;
+        }
+        .cta {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 1.5rem;
+        }
+        .cta a {
+            background: var(--accent);
+            color: var(--primary-bg);
+            padding: 0.9rem 2rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            box-shadow: 0 2px 6px rgba(25, 118, 210, 0.08);
+            transition: background 0.2s;
+        }
+        .cta a:hover {
+            background: var(--primary-dark);
+        }
+        .contact {
+            background: var(--card-bg);
+            padding: 1rem;
+            border-radius: 6px;
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+        .contact p {
+            margin: 0.5rem 0;
+        }
+        .info {
+            background: var(--card-bg);
+            padding: 1rem;
+            border-radius: 6px;
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 1rem;
+            }
+        }
+    </style>
+    <!-- No mode toggle, always dark mode -->
+</head>
+<body>
+    <header>
+        <h1>ECO CARD</h1>
+        <p style="font-size:1.1rem; margin-top:0.5rem;">Eco-friendly, smart networking for modern professionals and businesses.</p>
+    </header>
+    <div class="container">
+        <div class="info">
+            <strong>Switch to Digital Contact Cards!</strong> Reduce paper waste and enjoy easy, interactive networking. Share your contact info instantly with a QR code—perfect for individuals and companies.
+        </div>
+        <div class="section">
+            <h2>How It Works</h2>
+            <ul>
+                <li>Pay <strong>K250</strong> to Airtel Mobile Money <strong>0973876497 (Amos Mapili)</strong></li>
+                <li>Send a screenshot of your transaction to confirm payment</li>
+                <li>Fill in <strong>2-6</strong> of your social media links in the form</li>
+                <li>Receive your personalized digital contact card instantly!</li>
+            </ul>
+        </div>
+        <div class="cta">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeTPbHcy5Rmk3Q_G7je0Svkt14_mm5uDux-egTeW-SAUB7B1w/viewform?usp=header" target="_blank">Get Your Card</a>
+        </div>
+        <div class="contact">
+            <h2>Need Help?</h2>
+            <p>WhatsApp or call <a href="tel:+260957553196">0957553169</a> / <a href="tel:+260973876497">0973876497</a></p>
+            <p>Email: <a href="mailto:cardcontact366@gmail.com">cardcontact366@gmail.com</a></p>
+        </div>
+    </div>
+    <footer style="text-align:center; padding:1rem; background:var(--primary-dark); color:var(--text); margin-top:2rem; border-top:1px solid var(--accent);">
+        &copy; 2025 ECO CARD. All rights reserved.
+    </footer>
+</body>
+</html>
